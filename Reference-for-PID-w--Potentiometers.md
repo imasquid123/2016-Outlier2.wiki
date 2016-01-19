@@ -7,3 +7,6 @@ https://code.google.com/p/frcteam443/source/browse/trunk/2010_Post_Season/Geiseb
 
 //Connecting PID concepts to programing
 https://www.societyofrobots.com/programming_PID.shtml
+
+//Constructing potentiometer objects + Reading potentiometer output
+https://wpilib.screenstepslive.com/s/4485/m/13810/l/241877-potentiometers-measuring-joint-angle-or-linear-motion
